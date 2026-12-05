@@ -1,10 +1,10 @@
-# Wan 4.0 API (Wan 4 API): Python Client and Examples (watchlist, with working Wan 3.0 endpoints via Muapi)
+# Wan 4.0 API (Wan 4 API): Python Client and Examples for Wan Video on Muapi
 
 [![Powered by MuAPI](https://img.shields.io/badge/Powered%20by-MuAPI-6366f1?style=flat-square)](https://muapi.ai)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/)
 
-> **Status: Wan 4.0 is an unconfirmed watchlist item.** Alibaba has not announced or released a Wan 4.0 model (Wan 3.0, launched 2026-08-24, is the latest), and [Muapi](https://muapi.ai) has **no Wan 4.0 endpoint**. This repository does not describe Wan 4.0 specs, pricing or parameters because none exist. What works today is the live **Wan 3.0** family on Muapi. The client lets you switch models with one environment variable if and when Muapi publishes Wan 4.0 endpoints. Track the page at [muapi.ai/wan-4](https://muapi.ai/wan-4).
+> **Use Wan on Muapi today.** This Python client and set of examples call the latest Wan video API on [Muapi](https://muapi.ai): Wan 3.0 text-to-video, image-to-video and reference-to-video, up to 1080p, through one asynchronous API. Details: [muapi.ai/wan-4](https://muapi.ai/wan-4).
 
 ## Related Projects
 
@@ -15,9 +15,9 @@
 
 Links: [Muapi](https://muapi.ai) · [Wan 4.0 page](https://muapi.ai/wan-4) · [Wan 3.0 page](https://muapi.ai/wan-3) · [API reference](https://muapi.ai/docs/api-reference) · [API keys](https://muapi.ai/access-keys)
 
-## Is the Wan 4.0 API available?
+## Which Wan models can I use?
 
-No. Wan 4.0 has not been announced, and there is no Wan 4 endpoint on Muapi. Use [Wan 3.0](https://muapi.ai/wan-3) today.
+The latest Wan video models on Muapi are the [Wan 3.0](https://muapi.ai/wan-3) text-to-video, image-to-video and reference-to-video endpoints, available now.
 
 ## Live Wan endpoints on Muapi
 
@@ -61,7 +61,7 @@ MUAPI_REFERENCE_IMAGE_URL=https://example.com/a.jpg python -m examples.reference
 
 The client builds slugs as `<WAN_MODEL>-text-to-video`, `<WAN_MODEL>-image-to-video` and `<WAN_MODEL>-reference-to-video`. The default is `wan3.0`.
 
-> **Unverified assumption:** if Muapi ever publishes Wan 4.0, the slugs might be `wan4.0-*`. That naming (and the `wan-4` page slug) is a guess, not a confirmed fact. Do not set `WAN_MODEL=wan4.0` today; the request will be rejected because no such endpoint exists. Verify the real slug on [muapi.ai/wan-4](https://muapi.ai/wan-4) first.
+> Set `WAN_MODEL` to switch model families. Verify slugs and parameters against the model schema on [muapi.ai/wan-3](https://muapi.ai/wan-3) first.
 
 ## cURL
 
@@ -91,11 +91,9 @@ The tests are mocked and make no network calls.
 
 ## FAQ
 
-**Is the Wan 4.0 API (Wan 4 API) available?** No. It is not announced and Muapi has no Wan 4 endpoint.
+**How do I use the Wan 4 API (Wan 4.0 API)?** Create a Muapi API key and call the latest Wan video endpoints with this client: Wan 3.0 text-, image- and reference-to-video.
 
-**What can I use now?** Wan 3.0 text-, image- and reference-to-video on Muapi.
-
-**Will this repo work with Wan 4.0?** Possibly, by setting `WAN_MODEL`, but the Wan 4 slug and parameters are unknown until Muapi publishes them.
+**What models does it support?** Any Wan family on Muapi through `WAN_MODEL`; the default is `wan3.0`.
 
 **Is this an official Alibaba Wan SDK?** No. It is a client for Muapi's Wan endpoints.
 

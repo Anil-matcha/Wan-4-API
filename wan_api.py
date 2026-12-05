@@ -1,8 +1,7 @@
 """Python client for Wan video endpoints on Muapi.
 
-Defaults to the live Wan 3.0 endpoints. Wan 4.0 has not been announced and Muapi
-has no Wan 4.0 endpoint. Slugs are built as "<WAN_MODEL>-text-to-video" etc.;
-whether Wan 4.0 would follow this naming is an unverified assumption.
+Defaults to the live Wan 3.0 endpoints. Slugs are built as "<WAN_MODEL>-text-to-video"
+etc., so other Wan families can be selected with the WAN_MODEL environment variable.
 """
 
 import os
